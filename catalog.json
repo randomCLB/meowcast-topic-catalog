@@ -4,8 +4,8 @@
     "ambiguous title-only matches require human review",
     "selected-150e03ddfe150c44c2（ART）：根据来源同步回执，原处置文件当前不可读取；保留 deferred 状态，处置理由、冷却期及重新推荐条件待人工复核，依赖该缺失证据的候选不得自动通过。"
   ],
-  "master_sha256": "e8cc8e92cc35821c76e6dbe8cf74bc022ee43fc578681708e7010968ccebd8a7",
-  "record_count": 181,
+  "master_sha256": "ac257f5f456fc488910e9d1565c922e80c4a66024c819426beda20e87ed94ef5",
+  "record_count": 183,
   "records": [
     {
       "audience_question": "",
@@ -3988,8 +3988,52 @@
       "status": "published",
       "title": "奶酪医生破案：坏霉菌怎么被一两度温差赶走？",
       "updated_at": "2026-11-24T17:04:17+00:00"
+    },
+    {
+      "audience_question": "吃不到的东西为什么会让野生黑鼠愿意走进通道？找到最后几只入侵鼠为什么这么难？",
+      "communication_angle": "以野生动物为什么愿意靠近或走进设备为主线，结合悉尼研究和豪勋爵岛的真实监测难题。售罄是通往幻影诱饵的日常类比，叙事顺序由 Kimi 决定。",
+      "content_depth": "selection_packet",
+      "date": "2026-11-22",
+      "date_anomaly": false,
+      "disease_or_subject": "悉尼野生黑鼠；野生动物监测与入侵鼠类清除",
+      "drug_or_technology": "开放式动物监测通道、红外摄像、外置不可获取的食物线索",
+      "episode": null,
+      "episode_conflict": false,
+      "id": "selected-25b45069ffebfa7737",
+      "mechanism": "幻影诱饵是存在但不可获得的选项；实验证据为入内行为变化，改变对可得食物和机会成本的权衡属于机制假说。",
+      "primary_paper_doi": "10.1111/1365-2664.70623",
+      "primary_paper_title": "Information decoys improve animal engagement with management devices",
+      "primary_paper_url": "https://besjournals.onlinelibrary.wiley.com/doi/10.1111/1365-2664.70623",
+      "season": null,
+      "source_confidence": "verified",
+      "source_type": "selection_packet",
+      "status": "rejected",
+      "title": "商家促销的套路，居然也能用来捕鼠？",
+      "updated_at": "2026-11-29T09:20:30+00:00"
+    },
+    {
+      "audience_question": "人体还有哪些被忽略的检测窗口？为什么同样从嘴里取样，唾液和龈沟液能告诉我们的事不同？",
+      "communication_angle": "从一根牙线如何把牙龈边那点液体取出来讲起，再看它与 2025 年塔夫茨团队用唾液测皮质醇的牙线为什么会读出不同的信息。",
+      "content_depth": "selection_packet",
+      "date": "2026-11-18",
+      "date_anomaly": false,
+      "disease_or_subject": "龈沟液中的葡萄糖、尿酸和局部牙周炎症指标",
+      "drug_or_technology": "果胶涂层双纤维牙线、滑轮送样和微流控电化学传感",
+      "episode": 329,
+      "episode_conflict": false,
+      "id": "selected-5d9a8e9fa3c7bd3b45",
+      "mechanism": "轻柔的牙线动作让黏稠的龈沟液暂时更易流动，毛细作用把它引到线间，液桥留住样液，传感阵列结合体积校正读数。",
+      "primary_paper_doi": "10.1126/sciadv.aeg8698",
+      "primary_paper_title": "A floss-based platform for native gingival crevicular fluid analysis enables noninvasive systemic and oral health monitoring",
+      "primary_paper_url": "https://doi.org/10.1126/sciadv.aeg8698",
+      "season": null,
+      "source_confidence": "verified",
+      "source_type": "selection_packet",
+      "status": "published",
+      "title": "牙线除了剔牙，居然还能测尿酸和葡萄糖？",
+      "updated_at": "2026-12-01T05:17:29+00:00"
     }
   ],
   "schema": "meowcast_public_topic_catalog_v1",
-  "updated_at": "2026-11-24T17:06:57+00:00"
+  "updated_at": "2026-12-01T05:17:29+00:00"
 }
