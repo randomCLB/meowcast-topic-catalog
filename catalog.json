@@ -4,8 +4,8 @@
     "ambiguous title-only matches require human review",
     "selected-150e03ddfe150c44c2（ART）：根据来源同步回执，原处置文件当前不可读取；保留 deferred 状态，处置理由、冷却期及重新推荐条件待人工复核，依赖该缺失证据的候选不得自动通过。"
   ],
-  "master_sha256": "ac257f5f456fc488910e9d1565c922e80c4a66024c819426beda20e87ed94ef5",
-  "record_count": 183,
+  "master_sha256": "43ce0fc775a50f0661a835e369a70b96cf38233044e38e2e1a869ac68e1960f0",
+  "record_count": 185,
   "records": [
     {
       "audience_question": "",
@@ -4032,8 +4032,52 @@
       "status": "published",
       "title": "牙线除了剔牙，居然还能测尿酸和葡萄糖？",
       "updated_at": "2026-12-01T05:17:29+00:00"
+    },
+    {
+      "audience_question": "海鸟明明录到了船声，为什么研究人员在船舶追踪地图上找不到对应航迹？凭这张图评估海鸟遇上渔船的风险，会漏掉什么？",
+      "communication_angle": "从手机上的船位图切入，先讲南印度洋的信天翁怎样接收船舶雷达信号，再讲海鸟背上的麦克风怎样用另一种观测，帮助找出需要优先调查误捕风险的海域。",
+      "content_depth": "selection_packet",
+      "date": "2026-11-25",
+      "date_anomaly": false,
+      "disease_or_subject": "海鸟在海上接近渔船等船舶，以及由此产生的渔具误捕风险。",
+      "drug_or_technology": "鸟载微型录音器与 GPS，配合船舶自动识别系统（AIS）及部分水域的渔船监测系统（VMS）资料。",
+      "episode": 330,
+      "episode_conflict": false,
+      "id": "selected-fc712332dfa907579f",
+      "mechanism": "从鸟载录音辨认持续的低频船声，按录音时间和海鸟位置寻找可能对应的已追踪船舶，再判断现有航迹能解释多少船声。",
+      "primary_paper_doi": "10.1126/sciadv.aeh2224",
+      "primary_paper_title": "Unseen but not unheard: Animal-borne audio recorders reveal missing interactions between seabirds and untracked vessels",
+      "primary_paper_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819149",
+      "season": null,
+      "source_confidence": "verified",
+      "source_type": "selection_packet",
+      "status": "delivered",
+      "title": "给海鸟装上窃听器，结果发现地图上根本不存在的船",
+      "updated_at": "2026-12-02T18:30:15+00:00"
+    },
+    {
+      "audience_question": "同一段聲音，學會它是預告之後，為什麼腦幹對旋轉的反應會變？從搭車時聽見下一個彎的情境切入。",
+      "communication_angle": "以熟悉的副駕感受進場。人類路測讓聽眾明白提早知道動作可能改變感受，小鼠研究回答聲音如何影響可量到的前庭反應。用實驗選擇和觀察往下講，重點放在聲音的時機與可操作的神經迴路。",
+      "content_depth": "selection_packet",
+      "date": "2026-09-24",
+      "date_anomaly": false,
+      "disease_or_subject": "暈車、暈動症及旋轉誘發的小鼠暈動樣反應",
+      "drug_or_technology": "預告打轉起停的白噪音、神經活動記錄與光遺傳操控；人體情境用震動腰帶作比較",
+      "episode": 331,
+      "episode_conflict": false,
+      "id": "selected-ed9fbb7f498d74ebd1",
+      "mechanism": "小鼠接受固定聲音配對訓練後，中央杏仁核給前庭內側核 Cbln2 陽性神經元的抑制作用增強。抑制或啟動此連線會改變旋轉後的動作表現。",
+      "primary_paper_doi": "10.1038/s41467-026-77950-x",
+      "primary_paper_title": "The Neural Mechanism of Motion Sickness Alleviation by Anticipatory Sound",
+      "primary_paper_url": "https://nature.com/articles/s41467-026-77950-x",
+      "season": null,
+      "source_confidence": "verified",
+      "source_type": "selection_packet",
+      "status": "published",
+      "title": "暈車前的一聲預告",
+      "updated_at": "2026-12-05T13:18:24+00:00"
     }
   ],
   "schema": "meowcast_public_topic_catalog_v1",
-  "updated_at": "2026-12-01T05:17:29+00:00"
+  "updated_at": "2026-12-05T13:18:25+00:00"
 }
